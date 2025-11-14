@@ -163,7 +163,7 @@ PlayerSettings:
   androidMaxAspectRatio: 2.4
   androidMinAspectRatio: 1
   applicationIdentifier:
-    Standalone: com.Unity.3D-Stealth
+    Standalone: com.DefaultCompany.MaisonHant--e
   buildNumber:
     Standalone: 0
     VisionOS: 0
@@ -948,7 +948,7 @@ PlayerSettings:
   cloudProjectId: 828386d4-cf62-474d-b127-a56b5b7f5b35
   framebufferDepthMemorylessMode: 0
   qualitySettingsNames: []
-  projectName: 
+  projectName: "MaisonHant\xE9e"
   organizationId: merveille001
   cloudEnabled: 0
   legacyClampBlendShapeWeights: 1
