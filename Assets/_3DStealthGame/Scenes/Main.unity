@@ -852,7 +852,18 @@ PrefabInstance:
       propertyPath: m_Name
       value: Gargoyle
       objectReference: {fileID: 0}
-    m_RemovedComponents: []
+    - target: {fileID: 6772655889997130673, guid: c35e187dc53919041a2fb47498098eab,
+        type: 3}
+      propertyPath: player
+      value: 
+      objectReference: {fileID: 161218700}
+    - target: {fileID: 8448844633155717559, guid: c35e187dc53919041a2fb47498098eab,
+        type: 3}
+      propertyPath: player
+      value: 
+      objectReference: {fileID: 161218700}
+    m_RemovedComponents:
+    - {fileID: 6772655889997130673, guid: c35e187dc53919041a2fb47498098eab, type: 3}
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
     m_AddedComponents: []
