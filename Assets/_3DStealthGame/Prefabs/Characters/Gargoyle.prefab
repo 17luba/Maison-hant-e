@@ -31,7 +31,6 @@ Transform:
   m_ConstrainProportionsScale: 0
   m_Children:
   - {fileID: 6557392233315344328}
-  - {fileID: 6099206176888147455}
   m_Father: {fileID: 0}
   m_LocalEulerAnglesHint: {x: 0, y: 180, z: 0}
 --- !u!136 &188771287679649352
@@ -63,7 +62,7 @@ PrefabInstance:
   serializedVersion: 2
   m_Modification:
     serializedVersion: 3
-    m_TransformParent: {fileID: 3296722087517217008}
+    m_TransformParent: {fileID: 6557392233315344328}
     m_Modifications:
     - target: {fileID: 100043154819203000, guid: 4ae8905709325db4f9ac7e32b10938fe,
         type: 3}
@@ -93,12 +92,12 @@ PrefabInstance:
     - target: {fileID: 100043154819203000, guid: 4ae8905709325db4f9ac7e32b10938fe,
         type: 3}
       propertyPath: m_LocalRotation.y
-      value: 0
+      value: -0
       objectReference: {fileID: 0}
     - target: {fileID: 100043154819203000, guid: 4ae8905709325db4f9ac7e32b10938fe,
         type: 3}
       propertyPath: m_LocalRotation.z
-      value: 0
+      value: -0
       objectReference: {fileID: 0}
     - target: {fileID: 100043154819203000, guid: 4ae8905709325db4f9ac7e32b10938fe,
         type: 3}
@@ -189,7 +188,11 @@ PrefabInstance:
       objectReference: {fileID: 9100000, guid: d39e07218e09e8942be4a61dd38ebdda, type: 2}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
-    m_AddedGameObjects: []
+    m_AddedGameObjects:
+    - targetCorrespondingSourceObject: {fileID: 400000, guid: d3312d02a690eda48bd6807bf5c78084,
+        type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 6099206176888147455}
     m_AddedComponents: []
   m_SourcePrefab: {fileID: 100100000, guid: d3312d02a690eda48bd6807bf5c78084, type: 3}
 --- !u!4 &6557392233315344328 stripped
